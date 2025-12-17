@@ -1,13 +1,13 @@
 :root{
-    --white: #ffffff; /* надпись и логотип*/
-    --violet: #484283;  /* основной цвет сверху*/
-    --red: #F14F4F; /* цвет краснх кнопок*/
-    --gray-light: #FFFFFF1F; /* цвет огромного лого*/
-    --brown-ligt: #FFF4EE;  /* цвет подборки по параметрам и типа кросов*/
-    --gray-text: #444B58; /*цвет текста карточек*/
-    --brown: #DBBBA9; /*Цвет чекбокстов и рамок*/
-    --gray-question: #808080;  /*Цвет вопроса и нумерации*/ 
-    --gray-backgroud: #F3F6F6; /*Цвет фона с картой*/
+    --white: #ffffff; 
+    --violet: #484283;  
+    --red: #F14F4F; 
+    --gray-light: #FFFFFF1F;
+    --brown-ligt: #FFF4EE;  
+    --gray-text: #444B58; 
+    --brown: #DBBBA9; 
+    --gray-question: #808080;  
+    --gray-backgroud: #F3F6F6; 
 }
 * {
     margin: 0;
@@ -22,7 +22,7 @@ body {
 .header{
     background-color:  var(--violet)
 }
-/* Шапка */
+
 .head {
     display: flex;
     justify-content: space-between;
@@ -38,7 +38,6 @@ body {
     color: var(--white);
 }
 
-/* Навигация */
 .navigation {
     display: flex;
     gap: 25px;
@@ -49,15 +48,13 @@ body {
     color: var(--white);
     padding: 8px 16px;
     border-radius: 6px;
-    transition: all 0.3s ease;
     font-size: 16px;
 }
 
 .nav-link:hover {
-    background-color: #b7b6b6;
     color: var(--white);
 }
-/*Корзина*/
+
 .basket-content {
     display: flex;
     align-items: center;
@@ -68,7 +65,6 @@ body {
 .basket-icon {
     width: 20px;
     height: 20px;
-    margin-left: auto;
 }
 
 .basket-count {
@@ -85,13 +81,11 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    line-height: 1;
-   
 }
-/* основной хедер */
+
 .main__content {
     padding: 100px 37px; 
-    color: white;
+    color: var(--white);
     max-width: 1200px; 
 }
 .background-text {
@@ -115,21 +109,17 @@ body {
     font-size: 16px;
     margin-bottom: 30px;
     max-width: 400px;
-  
 }
 
-/* Кнопка на хедере */
 .purchases {
     background-color:var(--red);
-    color: white;
+    color: var(--white);
     border: none;
     padding: 15px 30px;
     font-size: 18px;
     border-radius: 8px;
 }
 
-
-/*Основной каталог*/
 .catalog{
     color: var(--gray-text);
     padding: 20px 25px;
@@ -145,22 +135,19 @@ body {
     gap: 30px;
     padding: 0 37px;
 }
-/*Сайдбар*/
+
 .grid__sidebar{
     grid-area: sidebar;
     background: var(--brown-ligt);
     border-radius: 8px;
     padding: 20px; 
-    display: block;
     color: var(--gray-text);
-    height: fit-content; 
 }
 .parameters {
     font-size: 24px;
     color: var(--gray-text);
     margin-bottom: 10px;
 }
-/* Цена */
 
 .price__rub {
     color: var(--gray-text);
@@ -184,8 +171,6 @@ body {
    padding: 10px 15px;
 }
 
-
-/*Пол*/
 .gender {
     margin-top: 20px;
     display: grid;
@@ -193,8 +178,7 @@ body {
     gap: 10px;
 }
 .gender-title { 
-    grid-column: 1 / -1;
-   
+    grid-column: 1 / -1;  
 }
 .gender-option {
     display: flex;
@@ -211,9 +195,8 @@ body {
     border-radius: 3px;
     margin-right: 8px;
     position: relative;
-    transition: all 0.3s;
 }
-/* Галочка для отмеченного чекбокса */
+
 .gender-checkbox:checked + .checkmark::after {
     content: "✓";
     position: absolute;
@@ -221,11 +204,8 @@ body {
     left: 1px;
     color: var(--brown);
     font-size: 14px;
-    
 }
 
-
-/*Сетка размеров*/
 .select__size {
     margin-top: 20px;
 }
@@ -239,7 +219,6 @@ body {
     text-align: center;
 }
 
-/*Кнопки сайдбара*/
 .buttons__sidebar {
     display: flex;
     flex-direction: column;
@@ -263,7 +242,7 @@ body {
     border-radius: 8px;
    
 }
-/*каталог кроссовок*/
+
 .grid__foot_catalog {
     grid-area: content;
     display: grid;
@@ -295,7 +274,7 @@ body {
 }
 .show_more {
     background-color: var(--red);
-    color: white;
+    color: var(--white);
     border: none;
     padding: 15px 30px;
     font-size: 18px;
@@ -303,7 +282,6 @@ body {
     align-items: center;
 }
 
-/*Контент о нас*/
 .word__aboutUs {
     position: relative;
     margin-top: 30px;
@@ -311,14 +289,13 @@ body {
     display: grid;
     grid-template-columns: 1fr auto;
     gap: 50px;
-    padding: 80px 37px;
-    height: fit-content; 
+    padding: 0px 37px;
 }
 .background-circle-man {
     position: absolute;
     top: 0;
     left: 0;
-    width: 550px;
+    width: 50px;
     height: 424px;
     z-index: 1; 
 }
@@ -336,7 +313,7 @@ body {
     margin-bottom: 30px;
     color: var(--white);
 }
-/* Полоска перед логотипом */
+
 .logo__about {
     position: relative;
     font-size: 20px;
@@ -346,6 +323,7 @@ body {
     margin-left: auto;
     width: fit-content; 
 }
+
 .logo__about::before {
     content: "";
     position: absolute;
@@ -359,8 +337,7 @@ body {
 .man {
     width: 680px;
     height: 580px;
--webkit-clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
-clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
+    clip-path: polygon(0 100%, 50% 0, 100% 0%, 50% 100%);
 }
 .man img {
     width: 100%;
@@ -368,21 +345,14 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
     object-fit: cover;
 }
 
-
-/*Карточки с вопросами*/
 .grid__questions{
-    margin-top: 50px;
     padding: 25px 37px; 
     background-color: var(--brown-ligt);
-    width: calc(100% - 74px); 
-    margin-left: auto;
-    margin-right: auto;
 }
 .grid__select_question{
     grid-area: content;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    margin-top: 10px;
     padding: 20px 20px;
     gap: 10px;
 }
@@ -397,7 +367,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
 .description__text{
     font-size: 16px;
     color: var(--gray-question);
-    border-bottom: solid 1px;
 }
 .question__card img{
     width: 280px;
@@ -420,7 +389,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
     border-radius: 3px;
     margin-right: 8px;
     position: relative;
-    transition: all 0.3s;
 }
 .number__page{
     border-top: solid 1px;
@@ -440,7 +408,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
     border-radius: 4px;
 }
 
-/*Наша команда*/
 .our__team {
     position: relative;
 }
@@ -462,7 +429,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
 .our__team{
     background-color: var(--violet);
     padding: 25px 37px; 
-    width: calc(100% - 74px); 
     margin-left: auto;
     margin-right: auto;
     margin-top: 50px;
@@ -475,7 +441,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
 .card__team{
     padding: 5px 5px;
     align-items: center;
-    
 }
 .card__team img{
     width: 85%;
@@ -490,7 +455,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
     color: var(--white);
     font-size: 16px;
 }
-
 
 .FAQ__head{
     margin-top: 30px;
@@ -527,7 +491,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
     border-bottom: solid 1px;
 }
 
-/*Контакты*/
 .contact_on_page {
     background-color: var(--gray-backgroud);
     margin-top: 50px;
@@ -544,8 +507,7 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
 }
 .main__office h3, .sale__office h3{
     font-size: 14px;
-    color: #B2B5BB;
-    text-transform: uppercase;
+    color: var(--gray-question);
 }
 .main__office__number, .sale__office__number {
     font-size: 30px;
@@ -593,7 +555,6 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
     width: 25px;
     height: 30px;
 }
-
 
 .down__page {
     display: grid;
@@ -678,11 +639,9 @@ clip-path: polygon(0 100%, 50% 0, 100% 0%, 100% 0%, 50% 100%, 0% 100%);
 .logo__insta {
     width: 157px;
     height: 55px;
-    grid-column: 1 / -1;
     text-align: center;
     margin-bottom: 20px;
 }
-
 
 .footer{
     margin-top: 50px;
